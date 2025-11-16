@@ -35,3 +35,8 @@ fastapi/
 # Operating system
 .DS_Store
 Thumbs.db
+
+.conda
+.aider.chat.history.md
+.aider.tags.cache.v4/
+.aider.input.history
