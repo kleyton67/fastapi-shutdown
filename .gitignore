@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+dist/
+build/
+*.egg-info/
+.eggs/
+.Python
+.pycache/
+
+# Uvicorn and FastAPI
+uvicorn/
+fastapi/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+*.swo
+*.bak
+*.old
+
+# IDEs and editors
+*.idea
+*.vscode
+*.swp
+*.swo
+*.sublime
+*.project
+*.user
+
+# Operating system
+.DS_Store
+Thumbs.db
